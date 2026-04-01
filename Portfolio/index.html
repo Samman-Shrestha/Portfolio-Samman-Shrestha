@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samman Shrestha — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- WaveSurfer -->
+  <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot"   id="cursor"></div>
+<div class="cursor-ring"  id="cursor-ring"></div>
+
+<!-- ── NAVBAR ─────────────────────────────────────────── -->
+<nav>
+  <div class="nav-logo">S·S</div>
+  <ul class="nav-links">
+    <li><a href="#music">Musics</a></li>
+    <li><a href="#terminal-section">Tech</a></li>
+    <li><a href="#footer">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ───────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-bg-blob"></div>
+
+  <div class="hero-inner">
+    <h1 class="hero-title reveal">SAMMAN</h1>
+
+    <p class="hero-subtitle reveal reveal-delay-1">Portfolio — 2025</p>
+
+    <div class="roles-wrapper reveal reveal-delay-2">
+      <div class="roles-track">
+        <div class="role-item">Developer</div>
+        <div class="role-item">Artist</div>
+        <div class="role-item">Model</div>
+        <!-- clone first for seamless loop -->
+        <div class="role-item">Developer</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ── MUSIC ──────────────────────────────────────────── -->
+<section id="music">
+  <div class="music-grid">
+
+    <!-- Text + Player -->
+    <div>
+      <p class="section-label reveal">Latest Release</p>
+
+      <h2 class="music-title reveal reveal-delay-1">tmi lai<br><em>samjhera</em></h2>
+
+      <p class="music-desc reveal reveal-delay-2">
+        A song that captures the weight of longing — written, composed, and performed by Samman Shrestha.
+      </p>
+
+      <!-- Glassmorphism Player -->
+      <div class="player-card reveal reveal-delay-3">
+        <div class="track-meta">
+          <div class="track-dot"></div>
+          <span class="track-name">tmi lai samjhera · Samman Shrestha</span>
+        </div>
+
+        <div id="waveform"></div>
+
+        <div class="player-controls">
+          <button class="play-btn" id="play-btn" aria-label="Play / Pause">▶</button>
+          <span class="time-display" id="time-display">0:00 / 0:00</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cover Art -->
+    <div class="cover-wrap reveal reveal-delay-1">
+      <img src="music-cover.jpg" alt="tmi lai samjhera — album cover">
+    </div>
+
+  </div>
+</section>
+
+<!-- ── TERMINAL / TECH ─────────────────────────────────── -->
+<section id="terminal-section">
+  <div class="terminal-container">
+
+    <p class="section-label reveal">About</p>
+    <h2 class="terminal-heading reveal reveal-delay-1">Tech &amp; Skills</h2>
+
+    <div class="terminal-window reveal reveal-delay-2">
+      <div class="terminal-topbar">
+        <div class="circle red"></div>
+        <div class="circle yellow"></div>
+        <div class="circle green-dot"></div>
+        <span class="terminal-title">samman@portfolio ~ </span>
+      </div>
+      <div class="terminal-body">
+        <div id="typewriter-code"></div>
+        <span class="terminal-cursor"></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── FOOTER ──────────────────────────────────────────── -->
+<footer id="footer">
+  <div class="footer-name">Samman Shrestha</div>
+
+  <ul class="footer-links">
+    <li><a href="#">Instagram</a></li>
+    <li><a href="#">SoundCloud</a></li>
+    <li><a href="#">GitHub</a></li>
+    <li><a href="#">Email</a></li>
+  </ul>
+
+  <p class="footer-copy">© 2025 Samman Shrestha — All rights reserved.</p>
+</footer>
+
+<!-- JS -->
+<script src="scripts.js"></script>
+
+</body>
+</html>
